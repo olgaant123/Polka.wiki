@@ -52,4 +52,4 @@
 
 ## Стек
 
-Kotlin, Jetpack Compose, Material 3, Room, DataStore, Supabase (Auth, Postgrest). Подробнее — в [[Architecture]] и [[Технологии]].
+Kotlin, Jetpack Compose, Material 3, Room, DataStore, Supabase (Auth, Postgrest). Подробнее — в [[Architecture]] и [[Technologies]].
