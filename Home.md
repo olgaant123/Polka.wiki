@@ -10,7 +10,7 @@
 | Настройки | DataStore |
 | Репозиторий | [github.com/olgaant123/Polka](https://github.com/olgaant123/Polka) |
 
-## Документация
+# Документация
 
 | Документ | Содержание |
 |---|---|
